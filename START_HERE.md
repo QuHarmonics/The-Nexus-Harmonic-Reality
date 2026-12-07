@@ -10,12 +10,13 @@ NEXUS begins from C1: **All things must change.** The research follows transform
 
 ## 1. Read the native machine
 
-Two current papers sit at the front of the corpus and are the shortest way in:
+Three current papers sit at the front of the corpus and are the shortest way in. The PDF is the published, citable version of each.
 
-| Paper | Date | What it is |
-| --- | --- | --- |
-| **[Continuation Is Circular](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.md)** | 6 December 2026 | The corpus read as one circle, in twenty-one self-contained sections. Renders in the browser; [Word edition](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.docx) and [checks notebook](The%20Nexus%20Domain/Code/Continuation%20Is%20Circular.ipynb) alongside. |
-| **[The Nexus Mathematical Compendium](The%20Nexus%20Domain/Published%20Papers/The%20Nexus%20Mathematical%20Compendium.docx)** | 7 December 2026 | The December architectural baseline: nine strata by dependency, a seven-stage interface pipeline, and a thirty-one node theorem dependency graph. |
+| Paper | Date | Read | What it is |
+| --- | --- | --- | --- |
+| **Continuation Is Circular** | December 2026 | [PDF](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.pdf) · [browser](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.md) | One distinction that cannot hold still, forced into a whole arithmetic, in twenty-one self-contained sections. |
+| **What a Reading Cannot Say** | 5 December 2026 | [PDF](The%20Nexus%20Domain/Published%20Papers/What%20a%20Reading%20Cannot%20Say.pdf) | What a reader keeps rather than what it separates: the witness set, its split at the reader's own limit, and three places where the next reader is forced. |
+| **The Nexus Mathematical Compendium** | 7 December 2026 | [PDF](The%20Nexus%20Domain/Published%20Papers/The%20Nexus%20Mathematical%20Compendium.pdf) | The December architectural baseline: nine strata by dependency, a seven-stage interface pipeline, a thirty-one node theorem dependency graph. |
 
 The seven-paper dependency route below is the one documented in the existing native-domain index. Follow this order to establish the vocabulary and operations before moving to external comparators; *Continuation Is Circular* is self-contained and recovers the same route from its own starting point.
 

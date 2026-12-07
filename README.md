@@ -20,7 +20,15 @@ NEXUS is an independent research program investigating the growth of computation
 
 ## Current work
 
-**[Continuation Is Circular](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.md)** (6 December 2026) reads the whole corpus as one circle in twenty-one self-contained sections, and renders directly in the browser. **[The Nexus Mathematical Compendium](The%20Nexus%20Domain/Published%20Papers/The%20Nexus%20Mathematical%20Compendium.docx)** (7 December 2026) is the December architectural baseline — nine strata ordered by dependency, a seven-stage interface pipeline, and a thirty-one node theorem dependency graph. Both sit in [Published Papers](The%20Nexus%20Domain/Published%20Papers/).
+Three papers sit at the front of the corpus. The PDF is the published, citable version of each.
+
+| Paper | Date | Read |
+|:--|:--|:--|
+| **Continuation Is Circular** | December 2026 | [PDF](./The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.pdf) · [in the browser](./The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.md) |
+| **What a Reading Cannot Say** | 5 December 2026 | [PDF](./The%20Nexus%20Domain/Published%20Papers/What%20a%20Reading%20Cannot%20Say.pdf) |
+| **The Nexus Mathematical Compendium** | 7 December 2026 | [PDF](./The%20Nexus%20Domain/Published%20Papers/The%20Nexus%20Mathematical%20Compendium.pdf) |
+
+*Continuation Is Circular* forces a whole arithmetic from one distinction that cannot hold still, in twenty-one self-contained sections. *What a Reading Cannot Say* takes the complement — what a reader keeps rather than what it separates — and finds that a reader's own kernel is always a factor, so autonomy is the limit every reader reaches. The *Compendium* is the December architectural baseline: nine strata ordered by dependency, a seven-stage interface pipeline, and a thirty-one node theorem dependency graph. All three are in [Published Papers](./The%20Nexus%20Domain/Published%20Papers/).
 
 ## Choose your entrance
 

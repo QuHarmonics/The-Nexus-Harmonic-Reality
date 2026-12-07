@@ -14,7 +14,7 @@
 
 ## Current papers
 
-**[Continuation Is Circular](./Published%20Papers/Continuation%20Is%20Circular.md)** (6 December 2026) reads the whole corpus as one circle in twenty-one self-contained sections, and is the shortest route into the native machine. **[The Nexus Mathematical Compendium](./Published%20Papers/The%20Nexus%20Mathematical%20Compendium.docx)** (7 December 2026) is the December architectural baseline: nine strata ordered by dependency, a seven-stage interface pipeline and a thirty-one node theorem dependency graph. Both are in [Published Papers](./Published%20Papers/).
+**[Continuation Is Circular](./Published%20Papers/Continuation%20Is%20Circular.pdf)** (December 2026) forces a whole arithmetic from one distinction that cannot hold still, and is the shortest route into the native machine; it also renders [in the browser](./Published%20Papers/Continuation%20Is%20Circular.md). **[What a Reading Cannot Say](./Published%20Papers/What%20a%20Reading%20Cannot%20Say.pdf)** (5 December 2026) takes the complement — what a reader keeps rather than what it separates — and finds the reader's own kernel is always a factor, so autonomy is the limit every reader reaches. **[The Nexus Mathematical Compendium](./Published%20Papers/The%20Nexus%20Mathematical%20Compendium.pdf)** (7 December 2026) is the December architectural baseline. All three are in [Published Papers](./Published%20Papers/).
 
 ## What this domain covers
 
