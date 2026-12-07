@@ -20,7 +20,19 @@ This area covers AI systems used to operate, test, and explain NEXUS—especiall
 
 ## Current collection
 
-The active Code collection contains 20 versioned Jupyter notebooks, one switch-kernel audit bundle and the v5.8 companion guide. The other three collections currently contain navigation indexes only. See the [historical catalog](../docs/catalog/) for preserved research files and the [research-first licensing policy](../LICENSE.md) for reuse terms.
+The active [Code](./Code/) collection carries 20 versioned Jupyter notebooks, one switch-kernel audit bundle and the v5.8 companion guide — the only domain outside the native one with executable material in the live checkout. The other three collections hold navigation indexes; their research is preserved at its published revision and indexed in the [historical catalog](../docs/catalog/).
+
+### Selected work in the archive
+
+| Paper | What it reads |
+|:--|:--|
+| [Nexus AI - A Local Language Model Bound to an Exact Reversible Compiler](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers/Nexus%20AI%20-%20A%20Local%20Language%20Model%20Bound%20to%20an%20Exact%20Reversible%20Compiler.pdf) | A local language model bound to an exact reversible compiler. |
+| [The Objection AI Wrote into My Papers](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers/The%20Objection%20AI%20Wrote%20into%20My%20Papers.pdf) | The objection a model raised against the corpus, kept in the record. |
+| [A Meta-Computational Ontology of Large Language Model Inference Exhaust Annihilation and the Nexus Harmonic Framework](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/A%20Meta-Computational%20Ontology%20of%20Large%20Language%20Model%20Inference%20Exhaust%20Annihilation%20and%20the%20Nexus%20Harmonic%20Framework.pdf) | Inference exhaust, annihilation and what a model leaves behind. |
+| [The Nexus Framework - Engineering Frontiers Of Large Language Model Development - From Data Curation To Post-](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/The%20Nexus%20Framework%20-%20Engineering%20Frontiers%20Of%20Large%20Language%20Model%20Development%20-%20From%20Data%20Curation%20To%20Post-.pdf) | Engineering frontiers of large language model development. |
+| [The Nexus Framework - A Unified Field Theory Of Recursive Harmonic Intelligence And Closed-Loop Metrology](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/The%20Nexus%20Framework%20-%20A%20Unified%20Field%20Theory%20Of%20Recursive%20Harmonic%20Intelligence%20And%20Closed-Loop%20Metrology.pdf) | A unified field reading for geometric intelligence. |
+
+Browse the [complete catalog](../docs/catalog/) or the [standalone archive search](../docs/archive-search.html) for everything else, and see the [research-first licensing policy](../LICENSE.md) for reuse terms.
 
 ## Navigate this area
 

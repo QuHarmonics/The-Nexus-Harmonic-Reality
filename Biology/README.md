@@ -18,9 +18,21 @@ Biology brings NEXUS to questions about organization and information in living s
 
 **Relationship to the foundation:** the [NEXUS Domain](../The%20Nexus%20Domain/) defines the native machine. Research here explores particular constructions, applications, or comparators without changing that domain by assumption.
 
-## Current collection
+## Selected work in the archive
 
-The four collections currently contain navigation indexes only. Relevant historical research remains in the public source archive; new curated deposits will be linked here. See the [historical catalog](../docs/catalog/) for preserved research files and the [research-first licensing policy](../LICENSE.md) for reuse terms.
+Sequence, folding and transformation. Protein folding is the longest-running external comparator in the corpus.
+
+The four collections in this area hold navigation indexes; the research itself is preserved at its published revision and indexed in the [historical catalog](../docs/catalog/). The papers below are selected by subject, and the archive holds more.
+
+| Paper | What it reads |
+|:--|:--|
+| [Sequence Constraint Coherence Predicts Two-State Protein Folding Rates v2](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Sequence%20Constraint%20Coherence%20Predicts%20Two-State%20Protein%20Folding%20Rates_v2.pdf) | Constraint coherence as a predictor of two-state folding rates. |
+| [Relativistic Budget Allocation in Protein Folding- The Lorentz-Form Latency Law](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Relativistic%20Budget%20Allocation%20in%20Protein%20Folding-%20The%20Lorentz-Form%20Latency%20Law.pdf) | The Lorentz-form latency law for folding budgets. |
+| [Nexus Trust Algebra Analysis Recursive Folding of Protein Folding with Frame Squaring](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Nexus%20Trust%20Algebra%20Analysis%20Recursive%20Folding%20of%20Protein%20Folding%20with%20Frame%20Squaring.pdf) | Recursive folding read through frame squaring. |
+| [Interdisciplinary Perspectives on Biomolecular Structure Interactions and Computational Analysis](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Interdisciplinary%20Perspectives%20on%20Biomolecular%20Structure%20Interactions%20and%20Computational%20Analysis.pdf) | Biomolecular structure interactions and computational analysis. |
+| [Forced Evolution in a Sealed Runtime- SHA-256, Biology, Language, and the Nexus Base Class](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Forced%20Evolution%20in%20a%20Sealed%20Runtime-%20SHA-256%2C%20Biology%2C%20Language%2C%20and%20the%20Nexus%20Base%20Class.pdf) | SHA-256, biology and language read against the base class. |
+
+Browse the [complete catalog](../docs/catalog/) or the [standalone archive search](../docs/archive-search.html) for everything else, and see the [research-first licensing policy](../LICENSE.md) for reuse terms.
 
 ## Navigate this area
 

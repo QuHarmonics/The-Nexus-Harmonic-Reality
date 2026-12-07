@@ -18,9 +18,21 @@ This section investigates connections between native binary transformations and 
 
 **Relationship to the foundation:** the [NEXUS Domain](../The%20Nexus%20Domain/) defines the native machine. Research here explores particular constructions, applications, or comparators without changing that domain by assumption.
 
-## Current collection
+## Selected work in the archive
 
-The four collections currently contain navigation indexes only. Relevant historical research remains in the public source archive; new curated deposits will be linked here. See the [historical catalog](../docs/catalog/) for preserved research files and the [research-first licensing policy](../LICENSE.md) for reuse terms.
+Phase, reversibility and information, read from the native machine outward rather than assumed from quantum postulates.
+
+The four collections in this area hold navigation indexes; the research itself is preserved at its published revision and indexed in the [historical catalog](../docs/catalog/). The papers below are selected by subject, and the archive holds more.
+
+| Paper | What it reads |
+|:--|:--|
+| [From Distinction to Quantum Structure](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/From%20Distinction%20to%20Quantum%20Structure.pdf) | Quantum structure reached from distinction alone. |
+| [AHRC COLLAPSE - Algebraic Hidden-channel Residue Collapse The SHA-256 Waist Is a Qubit](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/AHRC%20COLLAPSE%20-%20Algebraic%20Hidden-channel%20Residue%20Collapse%20The%20SHA-256%20Waist%20Is%20a%20Qubit.pdf) | Algebraic hidden-channel residue collapse; the SHA-256 waist read as a qubit. |
+| [SHA-256 QUANTUM EXECUTABLE - COMPUTATION TRACED AS SHAPE ONLY](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/SHA-256%20QUANTUM%20EXECUTABLE%20-%20COMPUTATION%20TRACED%20AS%20SHAPE%20ONLY.pdf) | Computation traced as shape only. |
+| [NOTEBOOK - SHA-256 as a Universal Switched Reluctance Machine Qubit Substrate and the A-Mark9 Synthesis](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/NOTEBOOK%20-%20SHA-256%20as%20a%20Universal%20Switched%20Reluctance%20Machine%20Qubit%20Substrate%20and%20the%20A-Mark9%20Synthesis.pdf) | A qubit substrate reading with the A-Mark9 synthesis. |
+| [The Nexus 2 Reformulation of Classical Relativistic and Quantum Systems](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/The%20Nexus%202%20Reformulation%20of%20Classical%20Relativistic%20and%20Quantum%20Systems.pdf) | One reformulation across the three regimes. |
+
+Browse the [complete catalog](../docs/catalog/) or the [standalone archive search](../docs/archive-search.html) for everything else, and see the [research-first licensing policy](../LICENSE.md) for reuse terms.
 
 ## Navigate this area
 
