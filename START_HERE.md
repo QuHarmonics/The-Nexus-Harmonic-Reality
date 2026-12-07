@@ -10,7 +10,14 @@ NEXUS begins from C1: **All things must change.** The research follows transform
 
 ## 1. Read the native machine
 
-The seven-paper dependency route below is the one documented in the existing native-domain index. Follow this order to establish the vocabulary and operations before moving to external comparators.
+Two current papers sit at the front of the corpus and are the shortest way in:
+
+| Paper | Date | What it is |
+| --- | --- | --- |
+| **[Continuation Is Circular](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.md)** | 6 December 2026 | The corpus read as one circle, in twenty-one self-contained sections. Renders in the browser; [Word edition](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.docx) and [checks notebook](The%20Nexus%20Domain/Code/Continuation%20Is%20Circular.ipynb) alongside. |
+| **[The Nexus Mathematical Compendium](The%20Nexus%20Domain/Published%20Papers/The%20Nexus%20Mathematical%20Compendium.docx)** | 7 December 2026 | The December architectural baseline: nine strata by dependency, a seven-stage interface pipeline, and a thirty-one node theorem dependency graph. |
+
+The seven-paper dependency route below is the one documented in the existing native-domain index. Follow this order to establish the vocabulary and operations before moving to external comparators; *Continuation Is Circular* is self-contained and recovers the same route from its own starting point.
 
 | Order | Source |
 | --- | --- |
@@ -37,19 +44,19 @@ The [published paper archive](https://github.com/QuHarmonics/The-Nexus-Harmonic-
 
 ## Repository map
 
-Counts below describe the Git tree at base commit [dc051a6](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/commit/dc051a6e3037d051b0e0f0d04520292d795b3395), before this navigation update. These are file counts, not counts of independent discoveries or unique papers.
+Counts below describe the historical snapshot at source revision [df0d09f](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/commit/df0d09f8c430bce44660e4986209afdb20395e04), the same revision the [catalog](docs/catalog/) indexes. These are file counts, including navigation files, revisions and companion artifacts — not counts of independent discoveries or unique papers.
 
 | Public collection | Files |
 | --- | ---: |
-| [Native domain](The%20Nexus%20Domain/) | 318 |
-| [Artificial Intelligence](Artificial%20Inteligence/) | 26 |
-| [Audit Trail](Audit%20Trail/) | 754 |
-| Biology, Chemistry, Computation, Cryptography, Material Science, Physics, Quantum Computation (4 each) | 28 |
+| [Native domain](The%20Nexus%20Domain/) | 319 |
+| [Artificial Intelligence](Artificial%20Inteligence/) | 27 |
+| [Audit Trail](Audit%20Trail/) | 755 |
+| Biology, Chemistry, Computation, Cryptography, Material Science, Physics, Quantum Computation (5 each) | 35 |
 | [Clay Prizes](Clay%20Prizes/) | 1 |
-| Root README | 1 |
-| **Total** | **1,128** |
+| Repository root | 3 |
+| **Total** | **1,140** |
 
-The tree contained 806 PDFs, 288 Markdown files, 21 notebooks, 7 ZIP bundles, 2 Python scripts and 4 text files. Some subject directories are navigation-only pending curation. This is a snapshot, not a claim about the complete research corpus.
+The snapshot holds 806 PDFs and 21 notebooks. Several subject directories are navigation-only pending curation. The active checkout is deliberately lightweight: it carries the current papers, 22 notebooks, the documentation and the portal, and links the bulk historical material at its preserved revision rather than duplicating it.
 
 ## 4. Use the ledger
 
