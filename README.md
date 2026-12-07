@@ -18,6 +18,10 @@
 
 NEXUS is an independent research program investigating the growth of computation from lawful transformation: native binary relations, addressing, continuation, closure, reversible reader–field operations and composition. It begins with what a structure requires rather than a search for values that fit an assumed result.
 
+## Current work
+
+**[Continuation Is Circular](The%20Nexus%20Domain/Published%20Papers/Continuation%20Is%20Circular.md)** (6 December 2026) reads the whole corpus as one circle in twenty-one self-contained sections, and renders directly in the browser. **[The Nexus Mathematical Compendium](The%20Nexus%20Domain/Published%20Papers/The%20Nexus%20Mathematical%20Compendium.docx)** (7 December 2026) is the December architectural baseline — nine strata ordered by dependency, a seven-stage interface pipeline, and a thirty-one node theorem dependency graph. Both sit in [Published Papers](The%20Nexus%20Domain/Published%20Papers/).
+
 ## Choose your entrance
 
 | Reader | Route |
@@ -29,7 +33,7 @@ NEXUS is an independent research program investigating the growth of computation
 | Historian | [History and provenance](docs/HISTORY.md) · [Audit Trail](Audit%20Trail/) |
 | Specific source | [Complete catalog](docs/catalog/) · [Standalone archive search](docs/archive-search.html) · [JSON](docs/catalog.json) |
 
-The historical catalog indexes **1,140 files** in its pinned source snapshot, including **806 PDFs and 21 notebooks**. The active checkout contains 22 notebooks (including the Ring Atlas and reference laboratory), the AI kernel audit bundle, documentation and the portal. The bulk historical material remains at the [preserved research revision](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/tree/462e8e558eafb9f333b7726eddf0e7a527ee93e1). The historical count is not a count of unique publications. Browse the Markdown indexes directly on GitHub, or follow [portal setup](PORTAL_SETUP.md) to serve the interactive site.
+The historical catalog indexes **1,140 files** in its pinned source snapshot, including **806 PDFs and 21 notebooks**. The active checkout is deliberately lightweight: the current papers, 22 notebooks (including the Ring Atlas and reference laboratory), the AI kernel audit bundle, documentation and the portal. The bulk historical material remains at the [preserved research revision](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/tree/462e8e558eafb9f333b7726eddf0e7a527ee93e1). The historical count is not a count of unique publications. Browse the Markdown indexes directly on GitHub, or follow [portal setup](PORTAL_SETUP.md) to serve the interactive site.
 
 ## Native architecture
 
@@ -60,7 +64,7 @@ The [native domain](The%20Nexus%20Domain/) supplies the foundational mathematica
 | Research area | Scope |
 | :-- | :-- |
 | [The Nexus Domain](The%20Nexus%20Domain/) | Native rings, continuation, closure and return |
-| [Artificial Intelligence](Artificial%20Inteligence/) | Compiler interfaces and model-assisted computation |
+| [Artificial Intelligence](Artificial%20Intelligence/) | Compiler interfaces and model-assisted computation |
 | [Computation](Computation/) | Algorithms and transformation structure |
 | [Cryptography](Cryptography/) | SHA-256 and related algebraic and geometric research |
 | [Quantum Computation](Quantum%20Computation/) | Phase, reversibility and information |

@@ -12,7 +12,7 @@
 
 ---
 
-> **Collection status:** This active collection currently contains its navigation README only. Its purpose below describes planned curated deposits; browse the [historical catalog](../../docs/catalog/) for earlier research.
+> **Collection status:** This collection holds its navigation README; the research for this area is preserved at its published revision. Start from the **selected reading list on the [Quantum Computation page](../)**, or browse the [historical catalog](../../docs/catalog/) and the [archive search](../../docs/archive-search.html).
 
 ## Purpose
 
@@ -28,7 +28,7 @@ A Markdown file should identify the version/date when available and link to its 
 
 **Follow the dependency chain and check the ledger.** Matching an operator pattern does not establish an implemented quantum algorithm or a physically realizable quantum system.
 
-**Research ledger:** **STANDS** = proved identity or external theorem; **RUNS** = executed readout with stated scope; **OPEN** = missing derivation/link; **DEAD END** = observed landing owned elsewhere; **PULL** = external or physical interpretation. These words are not interchangeable.
+See the [research ledger](../../README.md#research-ledger) for what STANDS, RUNS, OPEN, DEAD END and PULL mean.
 
 ## In this research area
 

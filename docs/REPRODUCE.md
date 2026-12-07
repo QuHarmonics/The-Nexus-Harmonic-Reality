@@ -1,6 +1,6 @@
 # Reproduce public examples
 
-[Documentation](README.md) · [Native code](../The%20Nexus%20Domain/Code) · [AI code](../Artificial%20Inteligence/Code)
+[Documentation](README.md) · [Native code](../The%20Nexus%20Domain/Code) · [AI code](../Artificial%20Intelligence/Code)
 
 ## Native audits
 
@@ -20,6 +20,6 @@ Also available: [Ring Atlas notebook](../The%20Nexus%20Domain/Code/NEXUS_Ring_At
 
 ## NEXUS AI
 
-The [v5.8 guide](../Artificial%20Inteligence/Code/NEXUS_AI_v5_8_README.md) specifies Python 3.10+, Jupyter and an optional local-model cell. Download the [v5.8 notebook](../Artificial%20Inteligence/Code/NEXUS_AI_v5_8_Unified.ipynb) and follow its instructions. [v5.9 Transit Atlas](../Artificial%20Inteligence/Code/NEXUS_AI_v5_9_Transit_Atlas.ipynb) and earlier versions remain available.
+The [v5.8 guide](../Artificial%20Intelligence/Code/NEXUS_AI_v5_8_README.md) specifies Python 3.10+, Jupyter and an optional local-model cell. Download the [v5.8 notebook](../Artificial%20Intelligence/Code/NEXUS_AI_v5_8_Unified.ipynb) and follow its instructions. [v5.9 Transit Atlas](../Artificial%20Intelligence/Code/NEXUS_AI_v5_9_Transit_Atlas.ipynb) and earlier versions remain available.
 
 Inspect code before running. Record revision, environment, inputs, seal where supplied, observed output and corrections. A deposited log is not a new reproduction; these experiments were not rerun for this update.

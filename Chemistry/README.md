@@ -18,9 +18,20 @@ This area is for NEXUS applications to chemistry, including molecular structure,
 
 **Relationship to the foundation:** the [NEXUS Domain](../The%20Nexus%20Domain/) defines the native machine. Research here explores particular constructions, applications, or comparators without changing that domain by assumption.
 
-## Current collection
+## Selected work in the archive
 
-The four collections currently contain navigation indexes only. Relevant historical research remains in the public source archive; new curated deposits will be linked here. See the [historical catalog](../docs/catalog/) for preserved research files and the [research-first licensing policy](../LICENSE.md) for reuse terms.
+Molecular and reaction systems. The smallest collection in the corpus; these are the chemistry-facing readings that exist.
+
+The four collections in this area hold navigation indexes; the research itself is preserved at its published revision and indexed in the [historical catalog](../docs/catalog/). The papers below are selected by subject, and the archive holds more.
+
+| Paper | What it reads |
+|:--|:--|
+| [The Nexus Framework - Re-Evaluating Chemical Anomalies As Phase Boundary Markers Within The Nexus Framew](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/The%20Nexus%20Framework%20-%20Re-Evaluating%20Chemical%20Anomalies%20As%20Phase%20Boundary%20Markers%20Within%20The%20Nexus%20Framew.pdf) | Chemical anomalies read as phase boundary markers. |
+| [The Nexus Framework - Recursive Mapping Of Chemical Elements As Harmonic Opcodes In The Nexus Framework](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/The%20Nexus%20Framework%20-%20Recursive%20Mapping%20Of%20Chemical%20Elements%20As%20Harmonic%20Opcodes%20In%20The%20Nexus%20Framework.pdf) | The elements mapped onto harmonic opcodes. |
+| [The Nexus Framework - The Psreq Pathway - A Molecular Framework For Viral Neutralization And Therapeutic Inno](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/The%20Nexus%20Framework%20-%20The%20Psreq%20Pathway%20-%20A%20Molecular%20Framework%20For%20Viral%20Neutralization%20And%20Therapeutic%20Inno.pdf) | A molecular framework for viral neutralization and therapeutic innovation. |
+| [Interdisciplinary Perspectives on Biomolecular Structure Interactions and Computational Analysis](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Interdisciplinary%20Perspectives%20on%20Biomolecular%20Structure%20Interactions%20and%20Computational%20Analysis.pdf) | Shared with Biology: structure interactions and computational analysis. |
+
+Browse the [complete catalog](../docs/catalog/) or the [standalone archive search](../docs/archive-search.html) for everything else, and see the [research-first licensing policy](../LICENSE.md) for reuse terms.
 
 ## Navigate this area
 
@@ -44,7 +55,7 @@ The four collections currently contain navigation indexes only. Relevant histori
 
 ## Other research domains
 
-[The Nexus Domain](../The%20Nexus%20Domain/) · [Artificial Intelligence](../Artificial%20Inteligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Material Science](../Material%20Science/)
+[The Nexus Domain](../The%20Nexus%20Domain/) · [Artificial Intelligence](../Artificial%20Intelligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Material Science](../Material%20Science/)
 
 ---
 

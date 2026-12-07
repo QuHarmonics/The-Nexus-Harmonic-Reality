@@ -12,7 +12,7 @@
 
 ---
 
-> **Collection status:** This active collection currently contains its navigation README only. Its purpose below describes planned curated deposits; browse the [historical catalog](../../docs/catalog/) for earlier research.
+> **Collection status:** This collection holds its navigation README; the research for this area is preserved at its published revision. Start from the **selected reading list on the [Biology page](../)**, or browse the [historical catalog](../../docs/catalog/) and the [archive search](../../docs/archive-search.html).
 
 ## Purpose
 
@@ -28,7 +28,7 @@ A file in this folder is a research publication or publication copy, not a blank
 
 **Cite the version actually read.** An operator-level correspondence is not equivalent to experimentally established biological mechanism.
 
-**Research ledger:** **STANDS** = proved identity or external theorem; **RUNS** = executed readout with stated scope; **OPEN** = missing derivation/link; **DEAD END** = observed landing owned elsewhere; **PULL** = external or physical interpretation. These words are not interchangeable.
+See the [research ledger](../../README.md#research-ledger) for what STANDS, RUNS, OPEN, DEAD END and PULL mean.
 
 ## In this research area
 

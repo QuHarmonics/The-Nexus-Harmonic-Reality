@@ -6,11 +6,15 @@
 
 **The native machine: structure, continuation, memory, closure, and return.**
 
-[← NEXUS home](../README.md) · [Published papers](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/tree/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers) · [Code](./Code/) · [Markdown](./Markdown/) · [Transcripts](./Transcripts/)
+[← NEXUS home](../README.md) · [Published papers](./Published%20Papers/) · [Code](./Code/) · [Markdown](./Markdown/) · [Transcripts](./Transcripts/)
 
 </div>
 
 ---
+
+## Current papers
+
+**[Continuation Is Circular](./Published%20Papers/Continuation%20Is%20Circular.md)** (6 December 2026) reads the whole corpus as one circle in twenty-one self-contained sections, and is the shortest route into the native machine. **[The Nexus Mathematical Compendium](./Published%20Papers/The%20Nexus%20Mathematical%20Compendium.docx)** (7 December 2026) is the December architectural baseline: nine strata ordered by dependency, a seven-stage interface pipeline and a thirty-one node theorem dependency graph. Both are in [Published Papers](./Published%20Papers/).
 
 ## What this domain covers
 
@@ -20,12 +24,12 @@ This is the **foundation of NEXUS**. It contains the ring as fixed model, the On
 
 ## Navigate this area
 
-The active domain contains the Ring Atlas notebook and navigation indexes. Historical papers, working records and audits are linked at their preserved revision; they are not duplicated in the current tree.
+The active domain holds the current papers, the Ring Atlas and the checks notebook. Earlier papers, working records and audits are linked at their preserved revision rather than duplicated here.
 
 | Collection | What belongs here |
 |:--|:--|
-| **[Published Papers](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/tree/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers)** | The rings-forward published corpus, including the native binary ring papers, One Inverter, Retained Continuation, and the Exact Algebra. |
-| **[Code](./Code/)** | Current Ring Atlas and links to historical reference implementations of partner maps, reversible steps, closure traces and collision laws. |
+| **[Published Papers](./Published%20Papers/)** | The rings-forward published corpus: the current December papers, the seven-paper dependency route, and the 53 preserved native papers. |
+| **[Code](./Code/)** | The Ring Atlas, the *Continuation Is Circular* checks notebook, and links to historical reference implementations of partner maps, reversible steps, closure traces and collision laws. |
 | **[Markdown](./Markdown/)** | Index of historical mathematical specifications, numbered formulas, dependency chains, ledgers and manuscript sources. |
 | **[Transcripts](./Transcripts/)** | The decisions, corrections, seals, and reasoning history that make the core's evolution auditable. |
 
@@ -50,11 +54,11 @@ The active domain contains the Ring Atlas notebook and navigation indexes. Histo
 6. [Retained Continuation](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers/Retained%20Continuation.pdf) — reader, field, and closure.
 7. [Exact Algebra of Retained Continuation](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers/Exact%20Algebra%20of%20Retained%20Continuation.pdf) — reversible multi-reader algebra.
 
-These are a **suggested dependency path**, not a claim that all other published work is obsolete. The [paper directory](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/tree/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Published%20Papers) contains additional material.
+These are a **suggested dependency path**, not a claim that all other published work is obsolete. [Published Papers](./Published%20Papers/) indexes the current work and the preserved corpus together; *Continuation Is Circular* is self-contained and recovers this route from its own starting point.
 
 ## Other research domains
 
-[Artificial Intelligence](../Artificial%20Inteligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/) · [Material Science](../Material%20Science/)
+[Artificial Intelligence](../Artificial%20Intelligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/) · [Material Science](../Material%20Science/)
 
 ---
 

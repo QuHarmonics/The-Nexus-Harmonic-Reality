@@ -18,9 +18,21 @@ Materials research addresses how local constraints and transformations relate to
 
 **Relationship to the foundation:** the [NEXUS Domain](../The%20Nexus%20Domain/) defines the native machine. Research here explores particular constructions, applications, or comparators without changing that domain by assumption.
 
-## Current collection
+## Selected work in the archive
 
-The four collections currently contain navigation indexes only. Relevant historical research remains in the public source archive; new curated deposits will be linked here. See the [historical catalog](../docs/catalog/) for preserved research files and the [research-first licensing policy](../LICENSE.md) for reuse terms.
+Material structure and transformation, mostly read through lattice closure and phase structure.
+
+The four collections in this area hold navigation indexes; the research itself is preserved at its published revision and indexed in the [historical catalog](../docs/catalog/). The papers below are selected by subject, and the archive holds more.
+
+| Paper | What it reads |
+|:--|:--|
+| [NOTEBOOK - Lattice Closure the Omega Gap Morphology and Recursive Synthesis](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/NOTEBOOK%20-%20Lattice%20Closure%20the%20Omega%20Gap%20Morphology%20and%20Recursive%20Synthesis.pdf) | Lattice closure, the omega gap and recursive synthesis. |
+| [Recursive Ray Echoes in a Bounded Lattice](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Recursive%20Ray%20Echoes%20in%20a%20Bounded%20Lattice.pdf) | Ray echoes inside a bounded lattice. |
+| [A Meta-Computational Synthesis of the Triadic Lattice, Fano Monads, and Recursive Harmonic Ontologies](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/A%20Meta-Computational%20Synthesis%20of%20the%20Triadic%20Lattice%2C%20Fano%20Monads%2C%20and%20Recursive%20Harmonic%20Ontologies.pdf) | The triadic lattice, Fano monads and recursive harmonic ontologies. |
+| [Phase-Locked Collapse](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Phase-Locked%20Collapse.pdf) | Collapse under phase locking. |
+| [Harmonic Drag  A Nexus Framework Treatise on the Nature and Necessity of Dark Matter](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/Audit%20Trail/Published%20Paper%20Archive/Harmonic%20Drag_%20A%20Nexus%20Framework%20Treatise%20on%20the%20Nature%20and%20Necessity%20of%20Dark%20Matter.pdf) | A treatise on the nature and necessity of dark matter. |
+
+Browse the [complete catalog](../docs/catalog/) or the [standalone archive search](../docs/archive-search.html) for everything else, and see the [research-first licensing policy](../LICENSE.md) for reuse terms.
 
 ## Navigate this area
 
@@ -44,7 +56,7 @@ The four collections currently contain navigation indexes only. Relevant histori
 
 ## Other research domains
 
-[The Nexus Domain](../The%20Nexus%20Domain/) · [Artificial Intelligence](../Artificial%20Inteligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/)
+[The Nexus Domain](../The%20Nexus%20Domain/) · [Artificial Intelligence](../Artificial%20Intelligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/)
 
 ---
 
