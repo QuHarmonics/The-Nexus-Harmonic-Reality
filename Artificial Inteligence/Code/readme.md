@@ -36,7 +36,7 @@ Suggested file companions: `README.md`, `requirements.txt` or environment detail
 
 **Run code before treating a trace as evidence.** An AI-produced explanation is not an execution certificate. Kernel outputs, recorded witnesses, and explicitly checked inverses own those claims.
 
-**Research ledger:** **STANDS** = proved identity or external theorem; **RUNS** = executed readout with stated scope; **OPEN** = missing derivation/link; **DEAD END** = observed landing owned elsewhere; **PULL** = external or physical interpretation. These words are not interchangeable.
+See the [research ledger](../../README.md#research-ledger) for what STANDS, RUNS, OPEN, DEAD END and PULL mean.
 
 ## In this research area
 

@@ -47,8 +47,7 @@ The native domain holds **53 papers** at its preserved revision, indexed in the 
 
 A source reference preserves the original derivation, its implementation and the observed result. Where a later paper corrects an earlier one, both remain: the correction is part of the record, not a replacement for it.
 
-**Research ledger:** **STANDS** = proved identity or external theorem · **RUNS** = executed readout with stated scope · **OPEN** = specified requirement whose route is missing · **DEAD END** = landing owned by another structure · **PULL** = external interpretation. These words are not interchangeable.
-
+See the [research ledger](../../README.md#research-ledger) for what STANDS, RUNS, OPEN, DEAD END and PULL mean.
 See [research-first licensing](../../LICENSE.md) and [provenance](../../PROVENANCE.md) for reuse and source-tracing requirements.
 
 ---
