@@ -58,7 +58,7 @@ These are a **suggested dependency path**, not a claim that all other published 
 
 ## Other research domains
 
-[Artificial Intelligence](../Artificial%20Inteligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/) · [Material Science](../Material%20Science/)
+[Artificial Intelligence](../Artificial%20Intelligence/) · [Computation](../Computation/) · [Cryptography](../Cryptography/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/) · [Material Science](../Material%20Science/)
 
 ---
 

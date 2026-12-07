@@ -64,7 +64,7 @@ The [native domain](The%20Nexus%20Domain/) supplies the foundational mathematica
 | Research area | Scope |
 | :-- | :-- |
 | [The Nexus Domain](The%20Nexus%20Domain/) | Native rings, continuation, closure and return |
-| [Artificial Intelligence](Artificial%20Inteligence/) | Compiler interfaces and model-assisted computation |
+| [Artificial Intelligence](Artificial%20Intelligence/) | Compiler interfaces and model-assisted computation |
 | [Computation](Computation/) | Algorithms and transformation structure |
 | [Cryptography](Cryptography/) | SHA-256 and related algebraic and geometric research |
 | [Quantum Computation](Quantum%20Computation/) | Phase, reversibility and information |

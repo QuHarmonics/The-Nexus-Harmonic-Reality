@@ -34,7 +34,7 @@ The seven-paper dependency route below is the one documented in the existing nat
 - [Ring Atlas](The%20Nexus%20Domain/Code/NEXUS_Ring_Atlas.ipynb) and [native code index](The%20Nexus%20Domain/Code/).
 - [Fixed-ring compiler documentation](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Markdown/ring_compiler_README.md).
 - [Ring instruction-set stack](https://github.com/QuHarmonics/The-Nexus-Harmonic-Reality/blob/462e8e558eafb9f333b7726eddf0e7a527ee93e1/The%20Nexus%20Domain/Markdown/NEXUS_ring_ISA_stack_1_to_64.md).
-- [AI v5.8 run guide](Artificial%20Inteligence/Code/NEXUS_AI_v5_8_README.md), [v5.8 notebook](Artificial%20Inteligence/Code/NEXUS_AI_v5_8_Unified.ipynb), and [v5.9 Transit Atlas](Artificial%20Inteligence/Code/NEXUS_AI_v5_9_Transit_Atlas.ipynb).
+- [AI v5.8 run guide](Artificial%20Intelligence/Code/NEXUS_AI_v5_8_README.md), [v5.8 notebook](Artificial%20Intelligence/Code/NEXUS_AI_v5_8_Unified.ipynb), and [v5.9 Transit Atlas](Artificial%20Intelligence/Code/NEXUS_AI_v5_9_Transit_Atlas.ipynb).
 
 Download individual artifacts rather than cloning the full historical repository if you only need a particular experiment. Inspect code and any external API requirements before running. Use the companion run records to establish the test scope. This guide does not rerun the experiments.
 
@@ -49,7 +49,7 @@ Counts below describe the historical snapshot at source revision [df0d09f](https
 | Public collection | Files |
 | --- | ---: |
 | [Native domain](The%20Nexus%20Domain/) | 319 |
-| [Artificial Intelligence](Artificial%20Inteligence/) | 27 |
+| [Artificial Intelligence](Artificial%20Intelligence/) | 27 |
 | [Audit Trail](Audit%20Trail/) | 755 |
 | Biology, Chemistry, Computation, Cryptography, Material Science, Physics, Quantum Computation (5 each) | 35 |
 | [Clay Prizes](Clay%20Prizes/) | 1 |

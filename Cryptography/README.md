@@ -57,7 +57,7 @@ Browse the [complete catalog](../docs/catalog/) or the [standalone archive searc
 
 ## Other research domains
 
-[The Nexus Domain](../The%20Nexus%20Domain/) · [Artificial Intelligence](../Artificial%20Inteligence/) · [Computation](../Computation/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/) · [Material Science](../Material%20Science/)
+[The Nexus Domain](../The%20Nexus%20Domain/) · [Artificial Intelligence](../Artificial%20Intelligence/) · [Computation](../Computation/) · [Physics](../Physics/) · [Quantum Computation](../Quantum%20Computation/) · [Biology](../Biology/) · [Chemistry](../Chemistry/) · [Material Science](../Material%20Science/)
 
 ---
 
